@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Fichaje</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    label { display: block; margin-top: 10px; }
+    button { margin-top: 15px; }
+    .resultado { margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <h2>Registro de fichaje</h2>
+
+  <label>
+    Fecha:
+    <input type="date" id="fecha">
+  </label>
+
+  <label>
+    Hora entrada:
+    <input type="time" id="horaEntrada">
+  </label>
+
+  <label>
+    Hora salida:
+    <input type="time" id="horaSalida">
+  </label>
+
+  <button onclick="calcularNocturnidad()">Calcular</button>
+
+  <div class="resultado" id="resultado"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
